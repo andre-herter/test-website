@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="de" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LaserPixelArt – Individuelle Lasergravur</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+      };
+    </script>
+    <style>
+      [data-de] {
+        transition: opacity 0.2s ease-in-out;
+      }
+    </style>
+  </head>
+
+  <body
+    class="bg-gray-50 text-gray-900 dark:bg-gray-950 dark:text-gray-100 font-sans"
+  >
+    <header
+      class="border-b border-gray-200 dark:border-gray-800 sticky top-0 bg-white/80 dark:bg-gray-950/80 backdrop-blur-md z-50"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center"
+      >
+        <div class="flex items-center space-x-3">
+          <img
+            src="img/logo.jpeg"
+            class="h-12 md:h-16 rounded-lg"
+            alt="LaserPixelArt Logo"
+          />
+          <span
+            class="text-xl md:text-2xl font-bold text-yellow-500 dark:text-yellow-400"
+            >LaserPixelArt</span
+          >
+        </div>
+
+        <nav class="space-x-6 hidden md:block text-sm font-medium">
+          <a
+            href="#about"
+            class="hover:text-yellow-500 transition-colors"
+            data-de="Über uns"
+            data-ru="О нас"
+            >Über uns</a
+          >
+          <a
+            href="#services"
+            class="hover:text-yellow-500 transition-colors"
+            data-de="Leistungen"
+            data-ru="Услуги"
+            >Leistungen</a
+          >
+          <a
+            href="#gallery"
+            class="hover:text-yellow-500 transition-colors"
+            data-de="Galerie"
+            data-ru="Галерея"
+            >Galerie</a
+          >
+          <a
+            href="#contact"
+            class="hover:text-yellow-500 transition-colors"
+            data-de="Kontakt"
+            data-ru="Контакт"
+            >Kontakt</a
+          >
+        </nav>
+
+        <div class="flex items-center space-x-2 md:space-x-4">
+          <div
+            class="flex bg-gray-200 dark:bg-gray-800 rounded-lg p-1 shadow-inner"
+          >
+            <button
+              id="btn-de"
+              class="px-3 py-1 rounded-md text-xs font-bold transition-all"
+            >
+              DE
+            </button>
+            <button
+              id="btn-ru"
+              class="px-3 py-1 rounded-md text-xs font-bold transition-all"
+            >
+              RU
+            </button>
+          </div>
+
+          <button
+            id="theme-toggle"
+            class="p-2 rounded-lg bg-gray-200 dark:bg-gray-800 hover:bg-gray-300 dark:hover:bg-gray-700 transition-colors"
+          >
+            🌓
+          </button>
+
+          <button
+            id="menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            class="md:hidden text-2xl"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="menu-overlay"
+        class="fixed inset-0 bg-black/60 hidden z-40"
+      ></div>
+      <div
+        id="mobile-menu"
+        class="fixed top-0 left-0 right-0 z-50 translate-y-[-100%] transition-transform duration-300 bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 shadow-xl"
+      >
+        <div class="flex flex-col text-center py-8 space-y-6">
+          <a
+            href="#about"
+            class="text-lg font-semibold"
+            data-de="Über uns"
+            data-ru="О нас"
+            >Über uns</a
+          >
+          <a
+            href="#services"
+            class="text-lg font-semibold"
+            data-de="Leistungen"
+            data-ru="Услуги"
+            >Leistungen</a
+          >
+          <a
+            href="#gallery"
+            class="text-lg font-semibold"
+            data-de="Galerie"
+            data-ru="Галерея"
+            >Galerie</a
+          >
+          <a
+            href="#contact"
+            class="text-lg font-semibold"
+            data-de="Kontakt"
+            data-ru="Контакт"
+            >Kontakt</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="py-20 md:py-32 text-center px-4">
+        <h1
+          class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight"
+          data-de="Individuelle Lasergravur nach Wunsch"
+          data-ru="Индивидуальная лазерная гравировка"
+        >
+          Individuelle Lasergravur nach Wunsch
+        </h1>
+        <p
+          class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto text-lg md:text-xl"
+          data-de="Personalisierte Gravuren auf Metall, Edelstahl, Holz und mehr. Perfekt für Geschenke, Firmenlogos, Schmuck & Erinnerungsstücke."
+          data-ru="Персонализированная гравировка на металле, нержавеющей стали, дереве и многом другом. Идеально для подарков, логотипов компаний, украшений и памятных вещей."
+        >
+          Personalisierte Gravuren auf Metall, Edelstahl, Holz und mehr. Perfekt
+          für Geschenke, Firmenlogos, Schmuck & Erinnerungsstücke.
+        </p>
+        <a
+          href="#contact"
+          class="mt-10 inline-block bg-yellow-400 text-black font-bold px-8 py-4 rounded-2xl hover:bg-yellow-300 hover:scale-105 transition-all shadow-lg"
+          data-de="Jetzt anfragen"
+          data-ru="Заказать сейчас"
+        >
+          Jetzt anfragen
+        </a>
+      </section>
+
+      <section
+        id="about"
+        class="py-20 border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900/50"
+      >
+        <div
+          class="max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center"
+        >
+          <div>
+            <h2
+              class="text-3xl font-bold mb-6"
+              data-de="Mach’s persönlich"
+              data-ru="Сделайте это личным"
+            >
+              Mach’s persönlich
+            </h2>
+            <p
+              class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed"
+              data-de="Wir erstellen hochwertige Lasergravuren genau nach deinem Wunschdesign. Egal ob Einzelstück oder Kleinserie."
+              data-ru="Мы создаем высококачественную лазерную гравировку точно по вашему индивидуальному заказу. Будь то единичный экземпляр или небольшая серия."
+            >
+              Wir erstellen hochwertige Lasergravuren genau nach deinem
+              Wunschdesign. Egal ob Einzelstück oder Kleinserie.
+            </p>
+          </div>
+          <div
+            class="bg-gray-50 dark:bg-gray-800 rounded-3xl p-8 border border-gray-200 dark:border-gray-700 shadow-sm"
+          >
+            <ul class="space-y-4 text-lg">
+              <li class="flex items-center space-x-3">
+                <span class="text-yellow-500 text-xl">✔</span>
+                <span data-de="Wunschgravur" data-ru="Гравировка на заказ"
+                  >Wunschgravur</span
+                >
+              </li>
+              <li class="flex items-center space-x-3">
+                <span class="text-yellow-500 text-xl">✔</span>
+                <span data-de="Schnelle Umsetzung" data-ru="Быстрое выполнение"
+                  >Schnelle Umsetzung</span
+                >
+              </li>
+              <li class="flex items-center space-x-3">
+                <span class="text-yellow-500 text-xl">✔</span>
+                <span data-de="Geschenkideen" data-ru="Идеи для подарков"
+                  >Geschenkideen</span
+                >
+              </li>
+              <li class="flex items-center space-x-3">
+                <span class="text-yellow-500 text-xl">✔</span>
+                <span
+                  data-de="Individuelle Designs"
+                  data-ru="Индивидуальный дизайн"
+                  >Individuelle Designs</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="services"
+        class="py-20 border-t border-gray-200 dark:border-gray-800"
+      >
+        <div class="max-w-6xl mx-auto px-4 text-center">
+          <h2
+            class="text-3xl font-bold mb-12"
+            data-de="Unsere Leistungen"
+            data-ru="Наши услуги"
+          >
+            Unsere Leistungen
+          </h2>
+          <div class="grid md:grid-cols-3 gap-8">
+            <div
+              class="group p-8 rounded-3xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 hover:border-yellow-400 transition-all shadow-sm"
+            >
+              <div class="text-4xl mb-4">⚙️</div>
+              <h3
+                class="text-xl font-bold mb-3"
+                data-de="Metallgravur"
+                data-ru="Гравировка по металлу"
+              >
+                Metallgravur
+              </h3>
+              <p
+                class="text-gray-600 dark:text-gray-400"
+                data-de="Edelstahl, Aluminium und eloxierte Metalle."
+                data-ru="Нержавеющая сталь, алюминий и анодированные металлы."
+              >
+                Edelstahl, Aluminium und eloxierte Metalle.
+              </p>
+            </div>
+            <div
+              class="group p-8 rounded-3xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 hover:border-yellow-400 transition-all shadow-sm"
+            >
+              <div class="text-4xl mb-4">🎁</div>
+              <h3
+                class="text-xl font-bold mb-3"
+                data-de="Geschenkartikel"
+                data-ru="Подарки"
+              >
+                Geschenkartikel
+              </h3>
+              <p
+                class="text-gray-600 dark:text-gray-400"
+                data-de="Uhren, Feuerzeuge, Anhänger und Besteck."
+                data-ru="Часы, зажигалки, кулоны и столовые приборы."
+              >
+                Uhren, Feuerzeuge, Anhänger und Besteck.
+              </p>
+            </div>
+            <div
+              class="group p-8 rounded-3xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 hover:border-yellow-400 transition-all shadow-sm"
+            >
+              <div class="text-4xl mb-4">🏢</div>
+              <h3
+                class="text-xl font-bold mb-3"
+                data-de="B2B Branding"
+                data-ru="Брендинг для бизнеса"
+              >
+                B2B Branding
+              </h3>
+              <p
+                class="text-gray-600 dark:text-gray-400"
+                data-de="Firmenlogos, Typenschilder und Werbegeschenke."
+                data-ru="Логотипы компаний, шильдики и рекламные подарки."
+              >
+                Firmenlogos, Typenschilder und Werbegeschenke.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="gallery"
+        class="py-20 border-t border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-950"
+      >
+        <div class="max-w-6xl mx-auto px-4">
+          <h2
+            class="text-3xl font-bold mb-12 text-center"
+            data-de="Beispiele"
+            data-ru="Примеры работ"
+          >
+            Beispiele
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <img
+              src="img/project/project1.png"
+              alt="Laser Art 1"
+              class="w-full h-64 object-cover rounded-2xl shadow-md hover:scale-[1.02] transition-transform"
+            />
+            <img
+              src="img/project/project2.png"
+              alt="Laser Art 2"
+              class="w-full h-64 object-cover rounded-2xl shadow-md hover:scale-[1.02] transition-transform"
+            />
+            <img
+              src="img/project/project3.png"
+              alt="Laser Art 3"
+              class="w-full h-64 object-cover rounded-2xl shadow-md hover:scale-[1.02] transition-transform"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        class="py-20 border-t border-gray-200 dark:border-gray-800"
+      >
+        <div class="max-w-4xl mx-auto px-4 text-center">
+          <h2
+            class="text-3xl font-bold mb-8"
+            data-de="Kontakt"
+            data-ru="Контакт"
+          >
+            Kontakt
+          </h2>
+          <p
+            class="text-gray-600 dark:text-gray-400 mb-10 text-lg"
+            data-de="Schreibe uns direkt auf WhatsApp oder per E-Mail für ein unverbindliches Angebot."
+            data-ru="Напишите нам напрямую в WhatsApp или по электронной почте для получения бесплатного предложения."
+          >
+            Schreibe uns direkt auf WhatsApp oder per E-Mail für ein
+            unverbindliches Angebot.
+          </p>
+          <div
+            class="flex flex-col md:flex-row justify-center items-center gap-4"
+          >
+            <a
+              href="https://wa.me/4915128987007"
+              class="flex items-center space-x-3 bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-2xl font-bold transition-all w-full md:w-auto shadow-lg shadow-green-500/20"
+            >
+              <span>📱 WhatsApp +49 151 289 87007</span>
+            </a>
+          </div>
+          <p class="mt-8 text-gray-500">
+            <span data-de="E-Mail:" data-ru="Эл. почта:">E-Mail:</span>
+            <a
+              href="mailto:laserpixelart@gmail.com"
+              class="underline hover:text-yellow-500"
+              >laserpixelart@gmail.com</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="py-12 text-center text-gray-500 dark:text-gray-500 border-t border-gray-200 dark:border-gray-800"
+    >
+      <div class="max-w-6xl mx-auto px-4">
+        <p
+          data-de="© 2026 LaserPixelArt – Alle Rechte vorbehalten"
+          data-ru="© 2026 LaserPixelArt – Все права защищены"
+        >
+          © 2026 LaserPixelArt – Alle Rechte vorbehalten
+        </p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
